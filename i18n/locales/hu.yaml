@@ -192,7 +192,7 @@ common:
       MemberInvalid: Tag érvénytelen
       MemberNotExisting: A tag nem létezik
       NotChanged: Az instance nem változott
-      NotFound: 'Instance nem található. Győződj meg róla, hogy a domain helyes. Nézd meg itt: https://zitadel.com/docs/apis/introduction#domains'
+      NotFound: "Instance nem található. Győződj meg róla, hogy a domain helyes. Nézd meg itt: https://zitadel.com/docs/apis/introduction#domains"
       NotificationPolicy:
         AlreadyExists: Default Notification Policy már létezik
         NotChanged: Default Notification Policy nem lett módosítva
@@ -618,7 +618,7 @@ common:
         NotChanged: Az új jelszó nem egyezhet meg a jelenlegi jelszóval
         NotFound: A jelszó nem található
         NotSet: A felhasználó nem állított be jelszót
-        NotSupported: 'A jelszó hash kódolása nem támogatott. További információ itt: https://zitadel.com/docs/concepts/architecture/secrets#hashed-secrets'
+        NotSupported: "A jelszó hash kódolása nem támogatott. További információ itt: https://zitadel.com/docs/concepts/architecture/secrets#hashed-secrets"
       PasswordComplexityPolicy:
         HasLower: A jelszónak tartalmaznia kell kisbetűt
         HasNumber: A jelszónak tartalmaznia kell számot
@@ -1437,7 +1437,7 @@ console:
     CLOSE: Bezárás
     CONFIGURE: Beállít
     CONTINUE: Folytatás
-    CONTINUEWITH: 'Folytatás ezzel: {{value}}'
+    CONTINUEWITH: "Folytatás ezzel: {{value}}"
     CONTINUEWITHOUTSAVE: Folytatás mentés nélkül
     COPIED: Vágólapra másolva.
     COPY: Másolás a vágólapra
@@ -1467,7 +1467,7 @@ console:
     RESET: Visszaállítás
     RESETCURRENT: Visszaállítás jelenlegire
     RESETDEFAULT: Alapértelmezettre állítás
-    RESETTO: 'Visszaállítás erre: '
+    RESETTO: "Visszaállítás erre: "
     RESTORE: Visszaállít
     SAVE: Mentés
     SAVENOW: Mentés most
@@ -1558,7 +1558,7 @@ console:
         ENDPOINT_DESCRIPTION: Adja meg azt a végpontot, ahol a kódja található. Győződjön meg arról, hogy elérhető számunkra!
         INTERRUPT_ON_ERROR: Hiba esetén megszakítás
         INTERRUPT_ON_ERROR_DESCRIPTION: Állítsa le az összes végrehajtást, ha a célok hibát adnak vissza
-        INTERRUPT_ON_ERROR_WARNING: 'Figyelem: Az „Hiba esetén megszakítás” funkció leállítja a műveleteket hiba esetén, ami kizáráshoz vezethet. Tesztelje kikapcsolt állapotban a bejelentkezés/létrehozás blokkolásának elkerülése érdekében.'
+        INTERRUPT_ON_ERROR_WARNING: "Figyelem: Az „Hiba esetén megszakítás” funkció leállítja a műveleteket hiba esetén, ami kizáráshoz vezethet. Tesztelje kikapcsolt állapotban a bejelentkezés/létrehozás blokkolásának elkerülése érdekében."
         NAME: Név
         NAME_DESCRIPTION: Adjon a céljának egy világos, leíró nevet, hogy később könnyen azonosítható legyen
         PAYLOAD_TYPE: Tartalom típusa
@@ -1673,7 +1673,7 @@ console:
       COMMAORENTERSEPERATION: separate with ↵
       CURRENT: Jelenlegi konfiguráció
       DEVMODE: Fejlesztői mód
-      DEVMODEDESC: 'Figyelem: Ha a fejlesztői mód be van kapcsolva, a redirect URI-k nem lesznek érvényesítve.'
+      DEVMODEDESC: "Figyelem: Ha a fejlesztői mód be van kapcsolva, a redirect URI-k nem lesznek érvényesítve."
       DEVMODE_DISABLED: Kikapcsolva
       DEVMODE_ENABLED: Engedélyezve
       FINGERPRINTS: SHA-256 tanúsítvány ujjlenyomatok
@@ -1686,7 +1686,7 @@ console:
         "3": Eszközkód
         "4": Token csere
       GRANTSECTION: Engedélyezési Típusok
-      GRANTTITLE: 'Válaszd ki az engedélyezési típusokat. Megjegyzés: Az implicit csak böngésző alapú alkalmazásoknál elérhető.'
+      GRANTTITLE: "Válaszd ki az engedélyezési típusokat. Megjegyzés: Az implicit csak böngésző alapú alkalmazásoknál elérhető."
       GRANTTYPE: Adományozási típusok
       IDTOKENROLEASSERTION: Felhasználói szerepkörök az ID Tokenben
       IDTOKENROLEASSERTION_DESCRIPTION: Ha kiválasztod, a hitelesített felhasználó kért szerepkörei hozzá lesznek adva az ID tokenhez.
@@ -1696,7 +1696,7 @@ console:
         CLIENTID: Ügyfél azonosító
         ISSUER: Kibocsátó
       IOSAPPLINKINCOMPLETE: Az iOS Team ID-t és Bundle ID-t együtt kell megadni, vagy mindkettőt üresen hagyni.
-      IOSDESC: 'Az apple-app-site-association fájlban webcredentials bejegyzésként jelenik meg: TEAMID.BUNDLEID.'
+      IOSDESC: "Az apple-app-site-association fájlban webcredentials bejegyzésként jelenik meg: TEAMID.BUNDLEID."
       IOSTITLE: iOS
       NOTRECOMMENDED: nem ajánlott
       OVERVIEWSECTION: Áttekintés
@@ -1790,14 +1790,14 @@ console:
     SAML:
       ACSURL: ACS végpont URL
       CERTIFICATE: SAML tanúsítvány
-      CHOOSEMETADATASOURCE: 'Add meg a SAML konfigurációdat az alábbi lehetőségek egyikével:'
+      CHOOSEMETADATASOURCE: "Add meg a SAML konfigurációdat az alábbi lehetőségek egyikével:"
       CONFIGSECTION: SAML Konfiguráció
       CREATEMETADATA: Metaadatok létrehozása
       DOWNLOADCERT: SAML tanúsítvány letöltése
       ENTITYID: Entity ID
       METADATA: Metaadatok
       METADATAFROMFILE: Metaadatok fájlból
-      METADATAOPT1: '1. lehetőség: Add meg az URL-t, ahol a metaadat fájl található'
+      METADATAOPT1: "1. lehetőség: Add meg az URL-t, ahol a metaadat fájl található"
       METADATAOPT2: 2. opció. Tölts fel egy fájlt, amely tartalmazza a metaadat XML-t
       METADATAOPT3: 3. opció. Hozz létre egy minimális metaadat fájlt menet közben ENTITYID és ACS URL megadásával
       SELECTION:
@@ -2062,7 +2062,7 @@ console:
           DESCRIPTION: Az aktív és közelgő webkulcsai. Egy új kulcs aktiválása deaktiválja az aktuálisat.
           FUTURE: Jövőbeli
           NEXT: Következő a sorban
-          NOTE: 'Megjegyzés: A JWKs OIDC végpont egy gyorsítótárazható választ ad vissza (alapértelmezett: 5 perc). Kerülje a kulcs túl korai aktiválását, mivel lehet, hogy még nem érhető el a gyorsítótárakban és az alkalmazásoknál.'
+          NOTE: "Megjegyzés: A JWKs OIDC végpont egy gyorsítótárazható választ ad vissza (alapértelmezett: 5 perc). Kerülje a kulcs túl korai aktiválását, mivel lehet, hogy még nem érhető el a gyorsítótárakban és az alkalmazásoknál."
           TITLE: Aktív és Jövőbeli Webkulcsok
           WARNING: A webkulcs kevesebb mint 5 perces
     USERS:
@@ -2517,27 +2517,27 @@ console:
     UNDERORGCONTEXT: Szervezeti oldalakon belül
   LANGUAGES:
     ar: العربية
-    bg: Bolgár
-    cs: Cseh
+    bg: Български
+    cs: Čeština
     de: Deutsch
     en: English
     es: Español
     fr: Français
     hu: Magyar
-    id: Indonéz
+    id: Bahasa Indonesia
     it: Italiano
     ja: 日本語
     ko: 한국어
-    mk: Macedón
-    nl: Holland
-    pl: Lengyel
-    pt: Portugál
+    mk: Македонски
+    nl: Nederlands
+    pl: Polski
+    pt: Português
     ro: Română
-    ru: Orosz
-    sv: Svéd
+    ru: Русский
+    sv: Svenska
     tr: Türkçe
     uk: Українська
-    zh: Egyszerűsített kínai
+    zh: 简体中文
   LOGINPOLICY:
     ADDIDP:
       DESCRIPTION: Előre definiált vagy saját magad által létrehozott szolgáltatókat választhatsz az azonosításhoz.
@@ -2563,7 +2563,7 @@ console:
     DIALOG:
       DELETE_DESCRIPTION: Egy adminisztrátor eltávolítására készülsz. Biztos vagy benne?
       DELETE_TITLE: Adminisztrátor eltávolítása
-    EDITFOR: 'Felhasználó szerepköreinek szerkesztése: {{value}}'
+    EDITFOR: "Felhasználó szerepköreinek szerkesztése: {{value}}"
     EDITROLE: Szerepkörök szerkesztése
     SHOWDETAILS: Kattints a részletek megjelenítéséhez.
   MEMBERROLES:
@@ -2707,7 +2707,7 @@ console:
         DESCRIPTION: Az szervezeted törlése folyamatban van. Ez elindít egy folyamatot, amelyben minden szervezethez kapcsolódó adat törlésre kerül. Ezt a műveletet most nem tudod visszavonni.
         ORGNAME: Név
         TITLE: Szervezet törlése
-        TYPENAME: 'Írd be: ''{{value}}'', hogy töröld a szervezeted.'
+        TYPENAME: "Írd be: '{{value}}', hogy töröld a szervezeted."
       REACTIVATE:
         DESCRIPTION: Épp most készülöd újraaktiválni a szervezetedet. A felhasználók újra be tudnak majd jelentkezni. Biztosan folytatod?
         TITLE: Szervezet újraaktiválása
@@ -2750,16 +2750,16 @@ console:
       ORGDETAIL_TITLE_WITHOUT_DOMAIN: Add meg az új szervezeted nevét.
       ORGDOMAIN:
         RESETMETHOD: Ellenőrzési módszer visszaállítása
-        TITLE: '{{value}} tulajdonjogának ellenőrzése'
-        VERIFICATION: 'Két kézi ellenőrzési módot kínálunk a tartományod érvényesítésére:'
-        VERIFICATION_DNS: '- DNS. Hozz létre egy TXT Record DNS bejegyzést'
-        VERIFICATION_DNS_CHALLENGE_LABEL: 'Ezt a kódot használd a TXT rekord értékeként:'
-        VERIFICATION_DNS_DESC: 'Ha te kezeled a {{ value }}-t és hozzáférsz a DNS rekordokhoz, létrehozhatsz egy új TXT rekordot a következő értékekkel:'
-        VERIFICATION_DNS_HOST_LABEL: 'Hoszt:'
-        VERIFICATION_HTML: '- HTTP. Helyezz el egy ideiglenes ellenőrző fájlt a weboldaladon'
+        TITLE: "{{value}} tulajdonjogának ellenőrzése"
+        VERIFICATION: "Két kézi ellenőrzési módot kínálunk a tartományod érvényesítésére:"
+        VERIFICATION_DNS: "- DNS. Hozz létre egy TXT Record DNS bejegyzést"
+        VERIFICATION_DNS_CHALLENGE_LABEL: "Ezt a kódot használd a TXT rekord értékeként:"
+        VERIFICATION_DNS_DESC: "Ha te kezeled a {{ value }}-t és hozzáférsz a DNS rekordokhoz, létrehozhatsz egy új TXT rekordot a következő értékekkel:"
+        VERIFICATION_DNS_HOST_LABEL: "Hoszt:"
+        VERIFICATION_HTML: "- HTTP. Helyezz el egy ideiglenes ellenőrző fájlt a weboldaladon"
         VERIFICATION_HTTP_DESC: Ha hozzáférsz a webhelyed hosztingjához, egyszerűen töltsd le az ellenőrző fájlt és töltsd fel a megadott URL-re
-        VERIFICATION_HTTP_FILE_LABEL: 'Ellenőrző fájl:'
-        VERIFICATION_HTTP_URL_LABEL: 'Várt URL:'
+        VERIFICATION_HTTP_FILE_LABEL: "Ellenőrző fájl:"
+        VERIFICATION_HTTP_URL_LABEL: "Várt URL:"
         VERIFICATION_NEWTOKEN_TITLE: Új Token Kérése
         VERIFICATION_SKIP: Most átugorhatod az ellenőrzést és folytathatod a szervezeted létrehozását, de ahhoz, hogy használhasd a domained, ezt a lépést be kell fejezni!
         VERIFICATION_SUCCESSFUL: A domain sikeresen ellenőrizve!
@@ -2881,7 +2881,7 @@ console:
     LOGIN_POLICY:
       DESCRIPTION: Határozd meg, hogyan lehet a felhasználókat hitelesíteni, és konfiguráld az Identity Provider-eket
       DESCRIPTIONCREATEADMIN: A felhasználók az alábbi elérhető Identity Provider-ek közül választhatnak.
-      DESCRIPTIONCREATEMGMT: 'A felhasználók az alábbi elérhető Identity Provider-ek közül választhatnak. Megjegyzés: Használhatod a rendszer által beállított szolgáltatókat, valamint csak a szervezeted számára beállított szolgáltatókat is.'
+      DESCRIPTIONCREATEMGMT: "A felhasználók az alábbi elérhető Identity Provider-ek közül választhatnak. Megjegyzés: Használhatod a rendszer által beállított szolgáltatókat, valamint csak a szervezeted számára beállított szolgáltatókat is."
       LIFETIME_INVALID: Az űrlap érvénytelen értékeket tartalmaz.
       PROVIDER_ADDED: Az azonosítószolgáltató aktiválva.
       SAVED: Sikeresen mentve!
@@ -2931,28 +2931,28 @@ console:
       LANGUAGE: Nyelv
       LANGUAGES:
         ar: العربية
-        bg: Bolgár
-        cs: Cseh
+        bg: Български
+        cs: Čeština
         de: Deutsch
         en: English
         es: Español
         fr: Français
         hu: Magyar
-        id: Indonéz
+        id: Bahasa Indonesia
         it: Italiano
         ja: 日本語
         ko: 한국어
-        mk: Macedón
-        nl: Holland
-        pl: Lengyel
-        pt: Portugál
+        mk: Македонски
+        nl: Nederlands
+        pl: Polski
+        pt: Português
         ro: Română
-        ru: Orosz
-        sv: Svéd
+        ru: Русский
+        sv: Svenska
         tr: Türkçe
         uk: Українська
-        zh: Egyszerűsített kínai
-      LANGUAGES_NOT_ALLOWED: 'Nem engedélyezett:'
+        zh: 简体中文
+      LANGUAGES_NOT_ALLOWED: "Nem engedélyezett:"
       NEWERVERSIONEXISTS: Újabb verzió létezik
       RESET_DESCRIPTION: Az alapértelmezett értékeket fogod visszaállítani. Minden elvégzett módosítás véglegesen törlésre kerül. Biztosan folytatni akarod?
       RESET_TITLE: Alapértelmezett értékek visszaállítása
@@ -3084,7 +3084,7 @@ console:
       ALL: Összes
       CHANGEDATE: Utoljára módosítva
       CREATE:
-        FOR_ORG: 'A projektengedély a következő számára lesz létrehozva:'
+        FOR_ORG: "A projektengedély a következő számára lesz létrehozva:"
         ORG_DESCRIPTION: Arra készülsz, hogy hozzáférést adj egy felhasználónak a(z) {{name}} szervezethez.
         ORG_DESCRIPTION_DESC: Válts a fenti fejlécen, hogy hozzáférést adj egy felhasználónak egy másik szervezethez.
         SEL_ORG: Szervezet keresése
@@ -3196,10 +3196,10 @@ console:
       ROLE: Szerepkör
       TITLE: Projekt
       TYPE:
-        GRANTED_SINGULAR: '{{name}} által Biztosított Projekt'
+        GRANTED_SINGULAR: "{{name}} által Biztosított Projekt"
         OWNED: Saját Projektek
         OWNED_SINGULAR: Saját Projekt
-      ZITADELPROJECT: 'Ez a Zitadel projekthez tartozik. Vigyázz: Ha változtatásokat hajtasz végre, a Zitadel lehet, hogy nem fog a szándékod szerint működni.'
+      ZITADELPROJECT: "Ez a Zitadel projekthez tartozik. Vigyázz: Ha változtatásokat hajtasz végre, a Zitadel lehet, hogy nem fog a szándékod szerint működni."
     ROLE:
       ACTIONS: Műveletek
       ADDDESCRIPTION: Add meg az új szerepkör adatait.
@@ -3249,7 +3249,7 @@ console:
       SHOWGRID: Rács megjelenítése
       SHOWTABLE: Táblázat megjelenítése
       STATE: Státusz
-      TOTAL: 'Bejegyzések összesen:'
+      TOTAL: "Bejegyzések összesen:"
       TYPE: Típus
     TOAST:
       CREATED: Projekt létrehozva.
@@ -3302,7 +3302,7 @@ console:
       RESET:
         DEFAULTDESCRIPTION: Készülsz visszaállítani a beállításaidat a példányod alapértelmezett konfigurációjára. Biztosan folytatni akarod?
         DEFAULTTITLE: Beállítás visszaállítása
-        LOGINPOLICY_DESCRIPTION: 'Figyelem: Ha folytatod, az Identity Provider beállítások is a példány beállításaira lesznek visszaállítva.'
+        LOGINPOLICY_DESCRIPTION: "Figyelem: Ha folytatod, az Identity Provider beállítások is a példány beállításaira lesznek visszaállítva."
     FEATURES:
       ACTIONS: Műveletek
       ACTIONS_DESCRIPTION: A Műveletek v2 lehetővé teszik az adat futtatások és célok kezelését. Ha az opció engedélyezve van, használhatod az új API-t és annak funkcióit.
@@ -3342,27 +3342,27 @@ console:
       NOT_ALLOWED: Nem engedélyezett nyelvek
       OPTIONS:
         ar: العربية
-        bg: Bolgár
-        cs: Cseh
+        bg: Български
+        cs: Čeština
         de: Deutsch
         en: English
         es: Español
         fr: Français
         hu: Magyar
-        id: Indonéz
+        id: Bahasa Indonesia
         it: Italiano
         ja: 日本語
         ko: 한국어
-        mk: Macedón
-        nl: Holland
-        pl: Lengyel
-        pt: Portugál
+        mk: Македонски
+        nl: Nederlands
+        pl: Polski
+        pt: Português
         ro: Română
-        ru: Orosz
-        sv: Svéd
+        ru: Русский
+        sv: Svenska
         tr: Türkçe
         uk: Українська
-        zh: Egyszerűsített kínai
+        zh: 简体中文
       SETASDEFAULT: Beállítás alapértelmezett nyelvként
     SECRETS:
       EXPIRY: Lejárat (percben)
@@ -3491,7 +3491,7 @@ console:
           DESCRIPTION: Tesztelheted az SMTP szolgáltató beállításait és ellenőrizheted a teszt eredményét, mielőtt elmentenéd azokat.
           RESULT: Az e-mail sikeresen elküldve
           TITLE: Teszteld a beállításokat
-        TITLE: '{{ value }} SMTP szolgáltató hozzáadása'
+        TITLE: "{{ value }} SMTP szolgáltató hozzáadása"
       TITLE: SMTP szolgáltató hozzáadása
     DETAIL:
       TITLE: SMTP szolgáltató beállításai
@@ -3562,7 +3562,7 @@ console:
       DELETE_SELF_DESCRIPTION: Véglegesen törölni fogod a személyes fiókodat. Ez kiléptet téged és törli a felhasználódat. Ez a művelet nem visszavonható!
       DELETE_SELF_TITLE: Fiók törlése
       DELETE_TITLE: Felhasználó törlése
-      TYPEUSERNAME: 'Írd be: ''{{value}}'', a megerősítéshez és a felhasználó törléséhez.'
+      TYPEUSERNAME: "Írd be: '{{value}}', a megerősítéshez és a felhasználó törléséhez."
       USERNAME: Bejelentkezési név
     EDITACCOUNT: Fiók szerkesztése
     EMAIL: E-mail
@@ -3721,7 +3721,7 @@ console:
       LOCKEDDESCRIPTION: Ez a felhasználó zárolásra került a maximális bejelentkezési kísérletek túllépése miatt, és fel kell oldani ahhoz, hogy újra használható legyen.
       LOGINMETHODS: Bejelentkezési módok
       LOGINNAMES: Bejelentkezési nevek
-      LOGINNAMESDESC: 'Ezek a bejelentkezési neveid:'
+      LOGINNAMESDESC: "Ezek a bejelentkezési neveid:"
       MY: Saját információim
       NOUSER: Nincs társított felhasználó.
       REACTIVATE: Újraaktiválás
@@ -4061,30 +4061,30 @@ login_v1:
   ExternalNotFound:
     Arabic: العربية
     AutoRegisterButtonText: Regisztráció
-    Bulgarian: Bolgár
-    Chinese: Egyszerűsített kínai
-    Czech: Cseh
+    Bulgarian: Български
+    Chinese: 简体中文
+    Czech: Čeština
     Description: Külső felhasználó nem található. Szeretnéd összekapcsolni a felhasználódat vagy automatikusan regisztrálni egy újat?
-    Dutch: Holland
-    English: Angol
-    French: Francia
-    German: Német
+    Dutch: Nederlands
+    English: English
+    French: Français
+    German: Deutsch
     Hungarian: Magyar
-    Indonesian: Indonéz
-    Italian: Olasz
-    Japanese: Japán
+    Indonesian: Bahasa Indonesia
+    Italian: Italiano
+    Japanese: 日本語
     Korean: 한국어
     LinkButtonText: Összekapcsolás
-    Macedonian: Macedón
+    Macedonian: Македонски
     NoOptionAvailable: Nem található a külső felhasználódhoz tartozó fiók, és új fiók sem hozható létre. Kérjük, lépj kapcsolatba az adminisztrátoroddal vagy a támogatással.
-    Polish: Lengyel
-    Portuguese: Portugál
+    Polish: Polski
+    Portuguese: Português
     PrivacyConfirm: Elfogadom a
     PrivacyLinkText: adatvédelmi szabályzatot
     Romanian: Română
-    Russian: Orosz
-    Spanish: Spanyol
-    Swedish: Svéd
+    Russian: Русский
+    Spanish: Español
+    Swedish: Svenska
     Title: Külső felhasználó nem található
     TosAndPrivacyLabel: Felhasználási feltételek
     TosConfirm: Elfogadom a
@@ -4094,36 +4094,36 @@ login_v1:
   ExternalRegistrationUserOverview:
     Arabic: العربية
     BackButtonText: Elutasít
-    Bulgarian: Bolgár
-    Chinese: Egyszerűsített kínai
-    Czech: Cseh
+    Bulgarian: Български
+    Chinese: 简体中文
+    Czech: Čeština
     Description: Átvettük a felhasználói adataidat a kiválasztott szolgáltatótól. Most megváltoztathatod vagy kiegészítheted őket.
-    Dutch: Holland
+    Dutch: Nederlands
     EmailLabel: E-mail
-    English: Angol
+    English: English
     ExternalLogin: vagy regisztrálj külső felhasználóval
     FirstnameLabel: Keresztnév
-    French: Francia
-    German: Német
+    French: Français
+    German: Deutsch
     Hungarian: Magyar
-    Indonesian: Indonéz
-    Italian: Olasz
-    Japanese: Japán
+    Indonesian: Bahasa Indonesia
+    Italian: Italiano
+    Japanese: 日本語
     Korean: 한국어
     LanguageLabel: Nyelv
     LastnameLabel: Vezetéknév
-    Macedonian: Macedón
+    Macedonian: Македонски
     NextButtonText: Mentés
     NicknameLabel: Becenév
     PhoneLabel: Telefonszám
-    Polish: Lengyel
-    Portuguese: Portugál
+    Polish: Polski
+    Portuguese: Português
     PrivacyConfirm: Elfogadom a
     PrivacyLinkText: adatvédelmi nyilatkozatot
     Romanian: Română
-    Russian: Orosz
-    Spanish: Spanyol
-    Swedish: Svéd
+    Russian: Русский
+    Spanish: Español
+    Swedish: Svenska
     Title: Külső felhasználói regisztráció
     TosAndPrivacyLabel: Felhasználási feltételek
     TosConfirm: Elfogadom a
@@ -4338,41 +4338,41 @@ login_v1:
   RegistrationUser:
     Arabic: العربية
     BackButtonText: Bejelentkezés
-    Bulgarian: Bolgár
-    Chinese: Egyszerűsített Kínai
-    Czech: Cseh
+    Bulgarian: Български
+    Chinese: 简体中文
+    Czech: Čeština
     Description: Add meg az adataidat. Az email címed lesz a bejelentkezési neved.
     DescriptionOrgRegister: Add meg az adataidat.
     Diverse: diverz / X
-    Dutch: Holland
+    Dutch: Nederlands
     EmailLabel: E-mail
-    English: Angol
+    English: English
     ExternalLogin: vagy regisztrálj külső felhasználóként
     Female: Nő
     FirstnameLabel: Keresztnév
-    French: Francia
+    French: Français
     GenderLabel: Nem
-    German: Német
+    German: Deutsch
     Hungarian: Magyar
-    Indonesian: Indonéz
-    Italian: Olasz
-    Japanese: Japán
+    Indonesian: Bahasa Indonesia
+    Italian: Italiano
+    Japanese: 日本語
     Korean: 한국어
     LanguageLabel: Nyelv
     LastnameLabel: Vezetéknév
-    Macedonian: Macedón
+    Macedonian: Македонски
     Male: Férfi
     NextButtonText: Következő
     PasswordConfirmLabel: Jelszó megerősítése
     PasswordLabel: Jelszó
-    Polish: Lengyel
-    Portuguese: Portugál
+    Polish: Polski
+    Portuguese: Português
     PrivacyConfirm: Elfogadom a
     PrivacyLinkText: adatvédelmi szabályzatot
     Romanian: Română
-    Russian: Orosz
-    Spanish: Spanyol
-    Swedish: Svéd
+    Russian: Русский
+    Spanish: Español
+    Swedish: Svenska
     Title: Regisztráció
     TosAndPrivacyLabel: Felhasználási feltételek
     TosConfirm: Elfogadom a
@@ -4445,11 +4445,11 @@ login_v2:
   device:
     request:
       deny: Elutasítás
-      description: 'A(z) {appName} hozzáférést kap a következőkhöz:'
+      description: "A(z) {appName} hozzáférést kap a következőkhöz:"
       disclaimer: Az Engedélyezés gombra kattintva engedélyezed, hogy a(z) {appName} és a Zitadel a saját felhasználási feltételeik és adatvédelmi irányelveik szerint használja az adataidat. Ezt a hozzáférést bármikor visszavonhatod.
       submit: Engedélyezés
       title: A(z) {appName} kapcsolódni szeretne
-      usercode__MISSING: 'Code displayed on your device:'
+      usercode__MISSING: "Code displayed on your device:"
     scope:
       email: Az e-mail címed megtekintése.
       offline_access: Offline hozzáférés engedélyezése a fiókodhoz.
@@ -4582,7 +4582,7 @@ login_v2:
       description: Sikeresen kijelentkeztél.
       title: Sikeres kijelentkezés
     title: Kijelentkezés
-    verifiedAt: 'Utoljára aktív: {time}'
+    verifiedAt: "Utoljára aktív: {time}"
   mfa:
     set:
       description: Válaszd ki az alábbi hitelesítési módok egyikét.
@@ -4685,7 +4685,7 @@ login_v2:
       length: Legalább {minLength} karakter hosszúnak kell lennie.
       matches: Egyezik
     errors:
-      accountLockedContactAdmin: ' A fiókod feloldásához fordulj a rendszergazdához'
+      accountLockedContactAdmin: " A fiókod feloldásához fordulj a rendszergazdához"
       codeOrVerificationRequired: Meg kell adnod egy ellenőrző kódot, vagy érvényes felhasználó-ellenőrzéssel kell rendelkezned
       couldNotCreateSessionForUser: Nem sikerült munkamenetet létrehozni a felhasználóhoz
       couldNotLoadAuthMethods: Nem sikerült betölteni a hitelesítési módszereket
@@ -4860,7 +4860,7 @@ login_v2_default:
   device:
     request:
       deny: Elutasítás
-      description: 'A(z) {appName} hozzáférést kap a következőkhöz:'
+      description: "A(z) {appName} hozzáférést kap a következőkhöz:"
       disclaimer: Az Engedélyezés gombra kattintva engedélyezed, hogy a(z) {appName} és a Zitadel a saját felhasználási feltételeik és adatvédelmi irányelveik szerint használja az adataidat. Ezt a hozzáférést bármikor visszavonhatod.
       submit: Engedélyezés
       title: A(z) {appName} kapcsolódni szeretne
@@ -4985,7 +4985,7 @@ login_v2_default:
       description: Sikeresen kijelentkeztél.
       title: Sikeres kijelentkezés
     title: Kijelentkezés
-    verifiedAt: 'Utoljára aktív: {time}'
+    verifiedAt: "Utoljára aktív: {time}"
   mfa:
     set:
       description: Válaszd ki az alábbi hitelesítési módok egyikét.
@@ -5088,7 +5088,7 @@ login_v2_default:
       length: Legalább {minLength} karakter hosszúnak kell lennie.
       matches: Egyezik
     errors:
-      accountLockedContactAdmin: ' A fiókod feloldásához fordulj a rendszergazdához'
+      accountLockedContactAdmin: " A fiókod feloldásához fordulj a rendszergazdához"
       codeOrVerificationRequired: Meg kell adnod egy ellenőrző kódot, vagy érvényes felhasználó-ellenőrzéssel kell rendelkezned
       couldNotCreateSessionForUser: Nem sikerült munkamenetet létrehozni a felhasználóhoz
       couldNotLoadAuthMethods: Nem sikerült betölteni a hitelesítési módszereket
@@ -5247,7 +5247,7 @@ notification:
     Greeting: Kedves {{.DisplayName}},
     PreHeader: Felhasználó Inicializálása
     Subject: Felhasználó Inicializálása
-    Text: 'Ez a felhasználó létre lett hozva. Használd a {{.PreferredLoginName}} felhasználónevet a bejelentkezéshez. Kérlek, kattints az alábbi gombra az inicializálási folyamat befejezéséhez. (Kód: {{.Code}}) Ha nem te kérted ezt az e-mailt, kérlek, hagyd figyelmen kívül.'
+    Text: "Ez a felhasználó létre lett hozva. Használd a {{.PreferredLoginName}} felhasználónevet a bejelentkezéshez. Kérlek, kattints az alábbi gombra az inicializálási folyamat befejezéséhez. (Kód: {{.Code}}) Ha nem te kérted ezt az e-mailt, kérlek, hagyd figyelmen kívül."
     Title: Felhasználó Inicializálása
   InviteUser:
     ButtonText: Meghívás elfogadása
@@ -5268,7 +5268,7 @@ notification:
     Greeting: Kedves {{.DisplayName}},
     PreHeader: Jelszó visszaállítása
     Subject: Jelszó visszaállítása
-    Text: 'Jelszó-visszaállítási kérelmet kaptunk. Kérjük, használd az alábbi gombot a jelszavad visszaállításához. (Kód: {{.Code}}) Ha nem kérted ezt az e-mailt, kérjük, hagyd figyelmen kívül.'
+    Text: "Jelszó-visszaállítási kérelmet kaptunk. Kérjük, használd az alábbi gombot a jelszavad visszaállításához. (Kód: {{.Code}}) Ha nem kérted ezt az e-mailt, kérjük, hagyd figyelmen kívül."
     Title: Jelszó visszaállítása
   PasswordlessRegistration:
     ButtonText: Jelszó Nélküli Bejelentkezés Hozzáadása
@@ -5282,7 +5282,7 @@ notification:
     Greeting: Kedves {{.DisplayName}},
     PreHeader: E-mail megerősítése
     Subject: E-mail megerősítése
-    Text: 'Egy új e-mail hozzá lett adva. Kérjük, használd az alábbi gombot az e-mail címed megerősítéséhez. (Kód: {{.Code}}) Ha nem adtál hozzá új e-mail címet, kérjük, hagyd figyelmen kívül ezt az e-mailt.'
+    Text: "Egy új e-mail hozzá lett adva. Kérjük, használd az alábbi gombot az e-mail címed megerősítéséhez. (Kód: {{.Code}}) Ha nem adtál hozzá új e-mail címet, kérjük, hagyd figyelmen kívül ezt az e-mailt."
     Title: E-mail megerősítése
   VerifyEmailOTP:
     ButtonText: Azonosítás
@@ -5296,7 +5296,7 @@ notification:
     Greeting: Kedves {{.DisplayName}},
     PreHeader: Telefon megerősítése
     Subject: Telefonszám ellenőrzése
-    Text: 'Új telefonszám került hozzáadásra. Kérlek, használd a következő kódot az ellenőrzéshez: {{.Code}}'
+    Text: "Új telefonszám került hozzáadásra. Kérlek, használd a következő kódot az ellenőrzéshez: {{.Code}}"
     Title: Telefon megerősítése
   VerifySMSOTP:
     Text: |-
