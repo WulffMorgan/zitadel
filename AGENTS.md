@@ -128,3 +128,4 @@ Tool-neutral runbooks live in `skills/` (see `skills/README.md`). Read the match
 ## Documentation
 - **Human Guide**: See `CONTRIBUTING.md` for setup and contribution details.
 - **API Design**: See `API_DESIGN.md` for API specific guidelines.
+- **i18n / translations**: See `i18n/README.md` for the unified locale pipeline (edit `i18n/locales/`, then `export.sh`). Also `CONTRIBUTING.md` § Contribute Translations.
