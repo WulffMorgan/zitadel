@@ -1,6 +1,3 @@
-Action:
-  Flow:
-    Type: {}
 AggregateTypes:
   action: Acțiuni
   device_auth: Autorizare dispozitiv
@@ -34,7 +31,6 @@ Errors:
     Store:
       NotConfigured: Stocarea activelor nu este configurată
       NotInitialized: Stocarea activelor nu este inițializată
-  Flow: {}
   IDMissing: ID lipsă
   IDP:
     AggregateTypes:
@@ -1148,7 +1144,6 @@ Errors:
       Blocked: Instanța este blocată
     NoneSpecified: Nu au fost specificate limite
     NotFound: Limitele nu au fost găsite
-  Member: {}
   NoChangesFound: Nicio modificare
   Notification:
     NoDomain: Niciun domeniu găsit pentru mesaj
@@ -1507,7 +1502,6 @@ EventTypes:
     deactivated: Dezactivați utilizatorul
     domain:
       claimed: Domeniul a fost revendicat
-    grant: {}
     human:
       phone:
         removed: Ștergeți numărul de telefon
@@ -1519,7 +1513,6 @@ EventTypes:
         removed: Ștergeți cheia
       secret:
         removed: Ștergeți cheia
-    password: {}
     phone:
       verified: Numărul de telefon verificat
     removed: Ștergeți utilizatorul
